@@ -5,11 +5,11 @@ permalink: /teaching-resources/
 author_profile: true
 ---
 
-## Teaching
+# Teaching
 
-### Macroeconomics
+## Macroeconomics
 
-#### Visualizations
+### Visualizations
 
 <style>
 .visualization-grid {
@@ -248,7 +248,7 @@ View Simulation
 </div>
 
 
-### Introductory Econometrics (PhD Level)
+## Introductory Econometrics (PhD Level)
 
 **Lecture Notes**
 
@@ -261,3 +261,11 @@ View Simulation
 7. [Tackle Endogeneity – Panel Data (Fixed Effects)](../files/IEX-LN/LN-13-PanelData-Technique.pdf){:target="_blank"}
 8. [Tackle Endogeneity – Difference in Differences](../files/IEX-LN/LN-14-Diff-in-Diff.pdf){:target="_blank"}
 9. [Dynamic Panel GMM](../files/IEX-LN/LN-Causal-Inference-Overview.pdf){:target="_blank"}
+
+## PRE-AI ERA Learning Resources I have developed
+[_**Tarangini**_](https://tarangini.onrender.com/home){:target="_blank"} is a web-based listing of teaching simulations I had developed. It is embarassing to showcase it and DO NOT actively create anything there. 
+Tarangini can be used as a companion to visualize concepts in Economics & Econometrics. Example of some simulations, developed using Python and the Dash framework:
+* Economic cost functions
+* Solow growth model
+* Basic Utility maximization
+* Central limit theorem
